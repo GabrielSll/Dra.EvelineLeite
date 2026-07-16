@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Eveline Leite | Neurodesenvolvimento Infantil</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="A Dra. Eveline Leite oferece acolhimento humanizado e prática baseada em evidências científicas no neurodesenvolvimento infantil em Fortaleza. Agende uma consulta.">
+  <meta name="keywords" content="Dra Eveline Leite, neuropediatra Fortaleza, neurodesenvolvimento infantil, autismo, TDAH, atraso de fala, pediatria">
+  <meta name="author" content="Dra. Eveline Leite">
+  
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              teal: {
+                DEFAULT: '#0da89b',
+                light: '#e6f6f5',
+                dark: '#0a897e',
+                hover: '#0c9c90',
+              },
+              purple: {
+                DEFAULT: '#8b5cf6',
+                light: '#f5f3ff',
+              },
+              pink: {
+                DEFAULT: '#ec4899',
+                light: '#fdf2f8',
+              },
+              yellow: {
+                DEFAULT: '#f59e0b',
+                light: '#fef3c7',
+              },
+              blue: {
+                DEFAULT: '#3b82f6',
+                light: '#eff6ff',
+              },
+              orange: {
+                DEFAULT: '#f97316',
+                light: '#fff7ed',
+              },
+              green: {
+                DEFAULT: '#10b981',
+                light: '#ecfdf5',
+              }
+            }
+          },
+          fontFamily: {
+            title: ['Outfit', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-700 font-body relative">
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/5585999999999" target="_blank" rel="noopener noreferrer" 
+     class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#128C7E] text-white p-4 rounded-full shadow-lg transition-transform hover:scale-110 flex items-center justify-center whatsapp-pulse"
+     id="whatsapp-floating" aria-label="Falar no WhatsApp">
+    <i data-lucide="phone" class="w-6 h-6 fill-current"></i>
+  </a>
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center space-x-3 shrink-0 focus:outline-none">
+        <div class="w-11 h-11 flex items-center justify-center rounded-full bg-slate-50 border border-slate-100 shadow-inner">
+          <!-- Stylized Modern Brain/Child SVG Logo -->
+          <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 15C30.67 15 15 30.67 15 50C15 62.33 21.36 73.18 31 79.5L38 72.5C30.73 67.75 26 59.43 26 50C26 36.75 36.75 26 50 26C63.25 26 74 36.75 74 50C74 59.43 69.27 67.75 62 72.5L69 79.5C78.64 73.18 85 62.33 85 50C85 30.67 69.33 15 50 15Z" fill="url(#logo-grad-1)"/>
+            <path d="M50 35C41.72 35 35 41.72 35 50C35 55 37.45 59.44 41.2 62.2L46.2 57.2C43.7 55.7 42 53.06 42 50C42 45.58 45.58 42 50 42C54.42 42 58 45.58 58 50C58 53.06 56.3 55.7 53.8 57.2L58.8 62.2C62.55 59.44 65 55 65 50C65 41.72 58.28 35 50 35Z" fill="url(#logo-grad-2)"/>
+            <circle cx="50" cy="50" r="4" fill="#ec4899" />
+            <defs>
+              <linearGradient id="logo-grad-1" x1="15" y1="15" x2="85" y2="85" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6"/>
+                <stop offset="0.5" stop-color="#0da89b"/>
+                <stop offset="1" stop-color="#ec4899"/>
+              </linearGradient>
+              <linearGradient id="logo-grad-2" x1="35" y1="35" x2="65" y2="65" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0da89b"/>
+                <stop offset="1" stop-color="#8b5cf6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-title font-bold text-slate-800 text-lg leading-tight tracking-tight">Dra. Eveline Leite</span>
+          <span class="text-[10px] uppercase font-bold tracking-widest text-brand-teal">Neuropediatria</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#sobre" class="text-slate-600 hover:text-brand-teal font-medium text-sm transition-colors duration-200">Sobre a Dra.</a>
+        <a href="#especialidades" class="text-slate-600 hover:text-brand-teal font-medium text-sm transition-colors duration-200">Especialidades</a>
+        <a href="#consultorio" class="text-slate-600 hover:text-brand-teal font-medium text-sm transition-colors duration-200">Consultório</a>
+        <a href="#avaliacoes" class="text-slate-600 hover:text-brand-teal font-medium text-sm transition-colors duration-200">Avaliações</a>
+      </nav>
+
+      <!-- CTA Desktop -->
+      <div class="hidden md:block">
+        <a href="https://wa.me/5585999999999" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center space-x-2 bg-brand-teal hover:bg-brand-teal-dark text-white font-semibold text-sm px-5 py-2.5 rounded-full shadow-md shadow-brand-teal/20 transition-all duration-200 hover:-translate-y-0.5">
+          <i data-lucide="phone" class="w-4 h-4 fill-current"></i>
+          <span>Agendar Consulta</span>
+        </a>
+      </div>
+
+      <!-- Hamburger Menu Button -->
+      <div class="md:hidden">
+        <button id="menu-btn" class="p-2 text-slate-600 hover:text-brand-teal focus:outline-none" aria-label="Abrir Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div id="mobile-overlay" class="fixed inset-0 bg-slate-900/50 z-40 hidden transition-opacity duration-300"></div>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-menu" class="fixed top-0 right-0 bottom-0 w-80 max-w-full bg-white z-50 shadow-2xl p-6 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between mb-8">
+        <span class="font-title font-bold text-slate-800 text-lg">Menu</span>
+        <button id="close-btn" class="p-2 text-slate-500 hover:text-slate-800 focus:outline-none" aria-label="Fechar Menu">
+          <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+      </div>
+      <nav class="flex flex-col space-y-5">
+        <a href="#sobre" class="menu-link text-slate-600 hover:text-brand-teal font-semibold text-base py-2 transition-colors duration-200">Sobre a Dra.</a>
+        <a href="#especialidades" class="menu-link text-slate-600 hover:text-brand-teal font-semibold text-base py-2 transition-colors duration-200">Especialidades</a>
+        <a href="#consultorio" class="menu-link text-slate-600 hover:text-brand-teal font-semibold text-base py-2 transition-colors duration-200">Consultório</a>
+        <a href="#avaliacoes" class="menu-link text-slate-600 hover:text-brand-teal font-semibold text-base py-2 transition-colors duration-200">Avaliações</a>
+      </nav>
+    </div>
+    <div class="mt-auto">
+      <a href="https://wa.me/5585999999999" target="_blank" rel="noopener noreferrer" 
+         class="w-full flex items-center justify-center space-x-2 bg-brand-teal hover:bg-brand-teal-dark text-white font-semibold py-3.5 rounded-full shadow-lg shadow-brand-teal/20 transition-all duration-200">
+        <i data-lucide="phone" class="w-5 h-5 fill-current"></i>
+        <span>Agendar Consulta</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="pt-20">
+
+    <!-- Hero Section -->
+    <section class="relative bg-white overflow-hidden py-16 md:py-24 lg:py-32">
+      <!-- Background Shapes -->
+      <div class="absolute inset-0 z-0 pointer-events-none opacity-30">
+        <div class="absolute top-10 right-10 w-96 h-96 bg-brand-teal-light rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-20 left-10 w-80 h-80 bg-purple-100 rounded-full blur-3xl"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Hero Text -->
+          <div class="lg:col-span-6 flex flex-col items-start space-y-6 reveal">
+            <!-- Review Badge -->
+            <div class="inline-flex items-center space-x-2 bg-[#fefce8] border border-[#fef08a] px-4 py-1.5 rounded-full shadow-sm">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+              <span class="text-xs sm:text-sm font-semibold text-amber-800">
+                Excelência e carinho: Avaliada com 5,0 por 219 famílias
+              </span>
+            </div>
+
+            <!-- Title -->
+            <h1 class="font-title font-extrabold text-slate-800 text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight">
+              O olhar atento que o desenvolvimento do seu <span class="text-brand-teal">filho merece.</span>
+            </h1>
+
+            <!-- Description -->
+            <p class="text-slate-600 text-base sm:text-lg md:text-xl font-light leading-relaxed">
+              Acolhimento humanizado, escuta sem pressa e base científica sólida. A Dra. Eveline avalia e acompanha o neurodesenvolvimento de maneira afetuosa e integral.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row w-full sm:w-auto gap-4 pt-4">
+              <a href="https://wa.me/5585999999999" target="_blank" rel="noopener noreferrer" 
+                 class="w-full sm:w-auto inline-flex items-center justify-center space-x-2.5 bg-brand-teal hover:bg-brand-teal-dark text-white font-bold px-8 py-4 rounded-full shadow-lg shadow-brand-teal/20 transition-all duration-200 hover:-translate-y-0.5">
+                <i data-lucide="phone" class="w-5 h-5 fill-current"></i>
+                <span>Agendar via WhatsApp</span>
+              </a>
+              <a href="#sobre" 
+                 class="w-full sm:w-auto inline-flex items-center justify-center border-2 border-brand-teal text-brand-teal hover:bg-brand-teal-light font-bold px-8 py-4 rounded-full transition-all duration-200 hover:-translate-y-0.5">
+                <span>Conhecer a Dra.</span>
+              </a>
+            </div>
+            
+            <!-- Arrow down (scroll hint for preventing false floor on mobile) -->
+            <div class="flex w-full justify-center lg:justify-start pt-6 text-slate-400 animate-bounce">
+              <a href="#sobre" aria-label="Ir para seção Sobre" class="hover:text-brand-teal">
+                <i data-lucide="chevrons-down" class="w-6 h-6"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Image & Floating elements -->
+          <div class="lg:col-span-6 flex justify-center items-center relative reveal delay-100">
+            <!-- Organic frame outline behind image -->
+            <div class="absolute -inset-4 bg-brand-teal-light rounded-3xl -rotate-2 transform scale-95 pointer-events-none"></div>
+            
+            <!-- Image Frame -->
+            <div class="relative w-full max-w-[480px] bg-white p-4 rounded-3xl shadow-xl z-10 border border-slate-100">
+              <img src="assets/consultorio_hero.jpg" alt="Consultório acolhedor da Dra Eveline Leite" 
+                   class="w-full h-auto aspect-square object-cover rounded-2xl shadow-inner">
+            </div>
+
+            <!-- Floating Badge Card -->
+            <div class="absolute bottom-6 -left-4 sm:left-4 z-20 bg-white/95 backdrop-blur px-5 py-4 rounded-2xl shadow-lg border border-slate-100 flex items-center space-x-3.5 animate-float max-w-[280px]">
+              <div class="w-10 h-10 rounded-full bg-brand-pink-light flex items-center justify-center shrink-0">
+                <i data-lucide="baby" class="w-5 h-5 text-brand-pink"></i>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title font-bold text-slate-800 text-sm leading-tight">Neurodesenvolvimento</span>
+                <span class="text-[11px] text-slate-500 font-medium">Acompanhamento de bebês a adolescentes</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-16 md:py-24 bg-gradient-to-b from-white to-slate-50 relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <!-- White Rounded Card Container -->
+        <div class="bg-white rounded-3xl shadow-xl shadow-slate-100/50 border border-slate-100 p-6 sm:p-10 md:p-14 flex flex-col items-center text-center reveal">
+          
+          <!-- Category Title -->
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-purple mb-2">Trajetória e Dedicação</span>
+          
+          <!-- Main Title -->
+          <h2 class="font-title font-extrabold text-slate-800 text-2xl sm:text-3xl md:text-4xl mb-6">
+            Dra. Eveline Leite
+          </h2>
+          
+          <!-- Custom Yellow Line decoration -->
+          <div class="w-20 h-1 bg-amber-400 rounded-full mb-10"></div>
+
+          <!-- Quote block -->
+          <p class="text-slate-700 font-title font-medium italic text-lg sm:text-xl md:text-2xl leading-relaxed max-w-3xl mb-8 text-slate-800/90">
+            "Minha vocação para a neuropediatria nasceu dentro de casa, na convivência amorosa e cheia de aprendizados com meu irmão mais novo, diagnosticado com Síndrome de Down e Autismo."
+          </p>
+
+          <!-- Biography Paragraph -->
+          <p class="text-slate-600 text-base sm:text-lg font-light leading-relaxed max-w-3xl mb-12">
+            Essa vivência única familiar despertou o desejo de oferecer às famílias um suporte médico que une a mais alta evidência científica ao carinho, acolhimento e compreensão real dos desafios cotidianos do neurodesenvolvimento.
+          </p>
+
+          <!-- Dual Badge Grid (Residencies) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl text-left mb-12">
+            <!-- Badge 1: Neurologia Pediátrica -->
+            <div class="bg-[#f0fbfb] border border-[#d2f3f1] p-5 rounded-2xl flex items-start space-x-4">
+              <div class="w-12 h-12 rounded-full bg-brand-teal-light flex items-center justify-center shrink-0">
+                <i data-lucide="graduation-cap" class="w-6 h-6 text-brand-teal"></i>
+              </div>
+              <div class="flex flex-col">
+                <h4 class="font-title font-bold text-slate-800 text-base mb-1">Neurologia Pediátrica</h4>
+                <p class="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
+                  Residência Médica pelo Hospital Santo Antônio (Obras Sociais Irmã Dulce - BA).
+                </p>
+              </div>
+            </div>
+
+            <!-- Badge 2: Pediatria Geral -->
+            <div class="bg-[#fff1f2] border border-[#ffe4e6] p-5 rounded-2xl flex items-start space-x-4">
+              <div class="w-12 h-12 rounded-full bg-brand-pink-light flex items-center justify-center shrink-0">
+                <i data-lucide="activity" class="w-6 h-6 text-brand-pink"></i>
+              </div>
+              <div class="flex flex-col">
+                <h4 class="font-title font-bold text-slate-800 text-base mb-1">Pediatria Geral</h4>
+                <p class="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
+                  Residência Médica pelo Hospital Universitário Alcides Carneiro (HUAC-PB).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CRM Badge -->
+          <div class="inline-flex items-center space-x-2 bg-brand-teal hover:bg-brand-teal-dark text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-full shadow-md shadow-brand-teal/15 select-none">
+            <span>CRM/CE 19634 - RQE 11933 - RQE 11860</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Especialidades Section -->
+    <section id="especialidades" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-teal mb-2 block">Apoio Especializado</span>
+          <h2 class="font-title font-extrabold text-slate-800 text-2xl sm:text-3xl md:text-4xl mb-4">
+            Áreas de Atendimento
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg font-light leading-relaxed">
+            Diagnóstico precoce, acompanhamento continuado e orientação terapêutica para que cada marco do desenvolvimento seja alcançado.
+          </p>
+        </div>
+
+        <!-- Specialties Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Card 1: Autismo (TEA) -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg shadow-slate-100/50 hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition-all duration-300 flex flex-col items-start reveal">
+            <div class="w-12 h-12 rounded-2xl bg-brand-purple-light flex items-center justify-center mb-6">
+              <i data-lucide="puzzle" class="w-6 h-6 text-brand-purple"></i>
+            </div>
+            <h3 class="font-title font-bold text-slate-800 text-xl mb-3">Autismo (TEA)</h3>
+            <p class="text-slate-600 text-sm font-light leading-relaxed">
+              Diagnóstico preciso baseado em evidências científicas e elaboração de planos terapêuticos personalizados para o desenvolvimento integral.
+            </p>
+          </div>
+
+          <!-- Card 2: TDAH & Comportamento -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg shadow-slate-100/50 hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition-all duration-300 flex flex-col items-start reveal delay-100">
+            <div class="w-12 h-12 rounded-2xl bg-brand-yellow-light flex items-center justify-center mb-6">
+              <i data-lucide="zap" class="w-6 h-6 text-brand-yellow"></i>
+            </div>
+            <h3 class="font-title font-bold text-slate-800 text-xl mb-3">TDAH & Comportamento</h3>
+            <p class="text-slate-600 text-sm font-light leading-relaxed">
+              Investigação de quadros de desatenção extrema, agitação motora, hiperatividade e desafios comportamentais/oposicionais.
+            </p>
+          </div>
+
+          <!-- Card 3: Atraso de Fala & Linguagem -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg shadow-slate-100/50 hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition-all duration-300 flex flex-col items-start reveal delay-200">
+            <div class="w-12 h-12 rounded-2xl bg-brand-pink-light flex items-center justify-center mb-6">
+              <i data-lucide="message-square" class="w-6 h-6 text-brand-pink"></i>
+            </div>
+            <h3 class="font-title font-bold text-slate-800 text-xl mb-3">Atraso de Fala & Linguagem</h3>
+            <p class="text-slate-600 text-sm font-light leading-relaxed">
+              Acompanhamento detalhado de atrasos de fala, distúrbios da comunicação infantil e marcos do desenvolvimento cognitivo.
+            </p>
+          </div>
+
+          <!-- Card 4: Síndromes Genéticas -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg shadow-slate-100/50 hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition-all duration-300 flex flex-col items-start reveal">
+            <div class="w-12 h-12 rounded-2xl bg-brand-green-light flex items-center justify-center mb-6">
+              <i data-lucide="dna" class="w-6 h-6 text-brand-green"></i>
+            </div>
+            <h3 class="font-title font-bold text-slate-800 text-xl mb-3">Síndromes Genéticas</h3>
+            <p class="text-slate-600 text-sm font-light leading-relaxed">
+              Suporte neurológico direcionado para crianças com Síndrome de Down, paralisia cerebral e outras condições genéticas raras.
+            </p>
+          </div>
+
+          <!-- Card 5: Dificuldades Escolares -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg shadow-slate-100/50 hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition-all duration-300 flex flex-col items-start reveal delay-100">
+            <div class="w-12 h-12 rounded-2xl bg-brand-blue-light flex items-center justify-center mb-6">
+              <i data-lucide="graduation-cap" class="w-6 h-6 text-brand-blue"></i>
+            </div>
+            <h3 class="font-title font-bold text-slate-800 text-xl mb-3">Dificuldades Escolares</h3>
+            <p class="text-slate-600 text-sm font-light leading-relaxed">
+              Abordagem de transtornos do aprendizado, dislexia, discalculia e apoio em conjunto com a escola da criança.
+            </p>
+          </div>
+
+          <!-- Card 6: Distúrbios do Sono -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-lg shadow-slate-100/50 hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 transition-all duration-300 flex flex-col items-start reveal delay-200">
+            <div class="w-12 h-12 rounded-2xl bg-brand-orange-light flex items-center justify-center mb-6">
+              <i data-lucide="moon" class="w-6 h-6 text-brand-orange"></i>
+            </div>
+            <h3 class="font-title font-bold text-slate-800 text-xl mb-3">Distúrbios do Sono</h3>
+            <p class="text-slate-600 text-sm font-light leading-relaxed">
+              Análise e manejo de dificuldades graves para iniciar ou manter o sono, terrores noturnos e ansiedade noturna.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Consultório Section (Green Banner with Waves) -->
+    <section id="consultorio" class="relative py-24 md:py-32 overflow-hidden bg-brand-teal text-white">
+      <!-- Wave Separator Top -->
+      <div class="absolute top-0 left-0 w-full overflow-hidden rotate-180 leading-[0]">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-[calc(100%+1.3px)] h-[40px] fill-slate-50">
+          <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1130.5,123.77,1057.4,111.4,985.66,92.83Z"></path>
+        </svg>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Text content left -->
+          <div class="lg:col-span-6 flex flex-col items-start space-y-6 reveal">
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#fef08a]">Ambiente Humanizado</span>
+            <h2 class="font-title font-extrabold text-white text-2xl sm:text-3xl md:text-4xl leading-tight">
+              Um consultório feito para encantar e brincar
+            </h2>
+            <p class="text-teal-50 text-base sm:text-lg font-light leading-relaxed">
+              Ir ao médico não precisa ser intimidador. Nosso consultório é inteiramente lúdico, dinâmico e projetado com cores alegres para acalmar a criança e permitir avaliações leves e eficientes através da brincadeira espontânea.
+            </p>
+
+            <!-- List points -->
+            <div class="flex flex-col space-y-6 w-full pt-4">
+              <!-- Point 1 -->
+              <div class="flex items-start space-x-4">
+                <div class="w-11 h-11 rounded-full bg-brand-yellow-light/20 flex items-center justify-center shrink-0">
+                  <i data-lucide="gamepad-2" class="w-5 h-5 text-[#fef08a]"></i>
+                </div>
+                <div class="flex flex-col">
+                  <h4 class="font-title font-bold text-white text-base">Sala de Atividades Lúdicas</h4>
+                  <p class="text-xs sm:text-sm text-teal-100 font-light mt-1">
+                    Espaço com brinquedos pedagógicos selecionados e mesa de dinossauros para a criança interagir feliz.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Point 2 -->
+              <div class="flex items-start space-x-4">
+                <div class="w-11 h-11 rounded-full bg-brand-pink-light/20 flex items-center justify-center shrink-0">
+                  <i data-lucide="heart" class="w-5 h-5 text-brand-pink-light"></i>
+                </div>
+                <div class="flex flex-col">
+                  <h4 class="font-title font-bold text-white text-base">Acolhimento Familiar</h4>
+                  <p class="text-xs sm:text-sm text-teal-100 font-light mt-1">
+                    Escuta focada e dedicada aos pais, tirando todas as dúvidas com paciência e suporte completo.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Point 3 -->
+              <div class="flex items-start space-x-4">
+                <div class="w-11 h-11 rounded-full bg-brand-green-light/20 flex items-center justify-center shrink-0">
+                  <i data-lucide="line-chart" class="w-5 h-5 text-brand-green-light"></i>
+                </div>
+                <div class="flex flex-col">
+                  <h4 class="font-title font-bold text-white text-base">Prática Baseada em Ciência</h4>
+                  <p class="text-xs sm:text-sm text-teal-100 font-light mt-1">
+                    Utilização de protocolos médicos internacionais atualizados com as diretrizes do neurodesenvolvimento.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image right -->
+          <div class="lg:col-span-6 flex justify-center items-center relative reveal delay-100">
+            <!-- Curved organic border wrapping image -->
+            <div class="relative w-full max-w-[480px] bg-white/10 p-3 sm:p-4 rounded-3xl border border-white/20 shadow-2xl">
+              <img src="assets/mesa_ludica.jpg" alt="Mesa infantil lúdica com dinossauros e brinquedos no consultório" 
+                   class="w-full h-auto aspect-[4/3] object-cover rounded-2xl shadow-md">
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Wave Separator Bottom -->
+      <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-[calc(100%+1.3px)] h-[40px] fill-slate-50">
+          <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Avaliações Section -->
+    <section id="avaliacoes" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-start">
+          
+          <!-- Rating Stats left -->
+          <div class="lg:col-span-5 flex flex-col items-start space-y-6 reveal">
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-pink mb-1">Opiniões Reais</span>
+            <h2 class="font-title font-extrabold text-slate-800 text-2xl sm:text-3xl md:text-4xl leading-tight">
+              Confiança e amor de 219 famílias
+            </h2>
+
+            <!-- Rating Big Box -->
+            <div class="bg-white border border-slate-100 rounded-3xl p-8 shadow-lg shadow-slate-100/50 flex flex-col items-center text-center w-full max-w-sm">
+              <span class="font-title font-black text-slate-800 text-6xl leading-none">5,0</span>
+              
+              <!-- Stars -->
+              <div class="flex items-center space-x-1 mt-4">
+                <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+              </div>
+
+              <span class="text-xs text-slate-500 font-semibold mt-3">219 avaliações no Google</span>
+              
+              <div class="w-full h-px bg-slate-100 my-6"></div>
+              
+              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" 
+                 class="inline-flex items-center space-x-2 text-brand-teal hover:text-brand-teal-dark font-bold text-sm transition-colors duration-200">
+                <span>Ver todas as avaliações no Google Maps</span>
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Reviews Grid right -->
+          <div class="lg:col-span-7 flex flex-col space-y-6 reveal delay-100">
+            <!-- Review 1 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md shadow-slate-100/30 flex flex-col space-y-4 hover:shadow-lg transition-shadow duration-200">
+              <!-- Rating Stars -->
+              <div class="flex items-center space-x-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+              </div>
+              <p class="text-slate-700 font-body text-base font-light italic leading-relaxed">
+                "Clínica com excelente estrutura, consultório super acolhedor."
+              </p>
+              <div class="flex items-center space-x-3.5 pt-1.5 border-t border-slate-50">
+                <div class="w-8 h-8 rounded-full bg-brand-teal/10 flex items-center justify-center shrink-0">
+                  <i data-lucide="user" class="w-4 h-4 text-brand-teal"></i>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-xs font-bold text-slate-800">Familiar de Paciente</span>
+                  <span class="text-[10px] text-slate-400">Google Maps</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md shadow-slate-100/30 flex flex-col space-y-4 hover:shadow-lg transition-shadow duration-200">
+              <!-- Rating Stars -->
+              <div class="flex items-center space-x-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+              </div>
+              <p class="text-slate-700 font-body text-base font-light italic leading-relaxed">
+                "Teve um papel fundamental no diagnóstico de autismo do meu filho."
+              </p>
+              <div class="flex items-center space-x-3.5 pt-1.5 border-t border-slate-50">
+                <div class="w-8 h-8 rounded-full bg-brand-teal/10 flex items-center justify-center shrink-0">
+                  <i data-lucide="user" class="w-4 h-4 text-brand-teal"></i>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-xs font-bold text-slate-800">Mãe de Paciente</span>
+                  <span class="text-[10px] text-slate-400">Google Maps</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-md shadow-slate-100/30 flex flex-col space-y-4 hover:shadow-lg transition-shadow duration-200">
+              <!-- Rating Stars -->
+              <div class="flex items-center space-x-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+              </div>
+              <p class="text-slate-700 font-body text-base font-light italic leading-relaxed">
+                "Sou muito grata a Deus por tê-la como médica da minha filha."
+              </p>
+              <div class="flex items-center space-x-3.5 pt-1.5 border-t border-slate-50">
+                <div class="w-8 h-8 rounded-full bg-brand-teal/10 flex items-center justify-center shrink-0">
+                  <i data-lucide="user" class="w-4 h-4 text-brand-teal"></i>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-xs font-bold text-slate-800">Família Agradecida</span>
+                  <span class="text-[10px] text-slate-400">Google Maps</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer / Contato Section -->
+    <section class="py-16 md:py-24 bg-white border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Contact Details left -->
+          <div class="lg:col-span-5 flex flex-col items-start space-y-6 reveal">
+            <h2 class="font-title font-extrabold text-slate-800 text-2xl sm:text-3xl md:text-4xl leading-tight">
+              Nosso Espaço em Fortaleza
+            </h2>
+            <p class="text-slate-600 text-base font-light leading-relaxed">
+              Estamos sediados no coração do Bairro de Fátima, em uma área estratégica com estacionamento privativo e total acessibilidade.
+            </p>
+
+            <div class="flex flex-col space-y-5 w-full pt-2">
+              <!-- Location detail -->
+              <div class="flex items-start space-x-3.5">
+                <div class="w-10 h-10 rounded-full bg-brand-teal-light flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5 text-brand-teal"></i>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-sm font-bold text-slate-800">Endereço</span>
+                  <p class="text-xs sm:text-sm text-slate-500 font-light mt-0.5 leading-relaxed">
+                    Av. Treze de Maio, 1383, 2º andar - Sala 203 - Bairro de Fátima, Fortaleza - CE, 60040-531
+                  </p>
+                </div>
+              </div>
+
+              <!-- Phone/WhatsApp detail -->
+              <div class="flex items-start space-x-3.5">
+                <div class="w-10 h-10 rounded-full bg-brand-teal-light flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="phone" class="w-5 h-5 text-brand-teal"></i>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-sm font-bold text-slate-800">WhatsApp Atendimento</span>
+                  <p class="text-xs sm:text-sm text-slate-500 font-light mt-0.5 leading-relaxed">
+                    (85) 99999-9999
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Maps iframe right -->
+          <div class="lg:col-span-7 flex justify-center items-center w-full reveal delay-100">
+            <div class="w-full h-80 sm:h-96 rounded-3xl overflow-hidden border border-slate-100 shadow-lg relative bg-slate-50">
+              <!-- Iframe do Google Maps -->
+              <iframe 
+                class="w-full h-full border-0 absolute inset-0"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.332306282806!2d-38.53678032415174!3d-3.737525343469145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c748faf335c05d%3A0xe9633c5e8b09ad3!2sAv.%20Treze de Maio%2C 1383%20-%20Fátima%2C Fortaleza%20-%20CE%2C 60040-531!5e0!3m2!1spt-BR!2sbr!4v1715878453472!5m2!1spt-BR!2sbr" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Localização do consultório no Google Maps">
+              </iframe>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="w-full h-px bg-slate-100 my-10"></div>
+        <div class="flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-400 font-medium">
+          <span>&copy; 2026 Dra. Eveline Leite. Todos os direitos reservados.</span>
+          <span class="mt-2 sm:mt-0">CRM/CE 19634 - RQE 11933 - RQE 11860</span>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External scripts -->
+  <script src="scripts.js"></script>
+
+</body>
+</html>
